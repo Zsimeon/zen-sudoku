@@ -1,0 +1,5 @@
+{
+  "name": "Zen Sudoku Master",
+  "description": "A feature-rich Sudoku application featuring a professional grid layout, note-taking mode with 3x3 candidate alignment, smart hints, and undo/redo functionality.",
+  "requestFramePermissions": []
+}
